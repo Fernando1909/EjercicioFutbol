@@ -6,6 +6,6 @@ public class CompeticionService implements com.example.ejerciciofutbol.service.C
 
     @Override
     public String registarPartido(Equipo team1, Equipo team2) {
-        return "";
+        
     }
 }
